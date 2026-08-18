@@ -1,0 +1,25 @@
+# Python bytecode / environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Uploaded resumes / temp files
+uploads/
+*.pdf
+*.docx
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# SQLite fallback database file if generated locally
+*.db
+*.sqlite3
